@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>シンプルToDoリスト</title>
+
+    <!-- CSSファイルを読み込む -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- アプリ全体 -->
+    <div class="container">
+
+        <!-- タイトルと画像 -->
+        <header>
+            <h1>ToDoリスト</h1>
+            <img
+                src="images/sample.png"
+                alt="ToDoリストのイラスト"
+                class="todo-image"
+            >
+            <p>今日やることを整理しましょう！</p>
+        </header>
+
+        <!-- やることの入力欄 -->
+        <div class="input-area">
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="やることを入力してください"
+            >
+        <button id="addButton" aria-label="追加">❄</button>
+        </div>
+
+        <!-- 残りの件数 -->
+        <p id="count">残り 0 件（全部で 0 件）</p>
+
+        <!-- ToDoリストを表示する場所 -->
+        <ul id="todoList"></ul>
+
+        <!-- JavaScriptファイルを読み込む -->
+        <script src="script.js"></script>
+
+    </div>
+    <canvas id="snowCanvas"></canvas> 
+
+    <script src="snow.js"></script>
+</body>
+</html>
